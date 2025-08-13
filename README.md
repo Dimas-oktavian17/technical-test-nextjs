@@ -34,3 +34,19 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Aplikasi Manajemen Pengguna
+### Ikhtisar Proyek
+Aplikasi ini adalah implementasi manajemen pengguna yang dibuat dengan Next.js. Meskipun awalnya diminta menggunakan Redux Toolkit, saya memilih Zustand untuk manajemen status karena siklusnya yang lebih sederhana dan mudah dipahami, terutama sebagai pengembang yang baru beralih dari ekosistem Vue/Nuxt.
+
+## Teknologi
+Framework: Next.js
+
+Manajemen State: Zustand
+
+UI/UX: shadcn/ui untuk komponen antarmuka dan Tanstack Table untuk kemudahan dalam mengelola tabel data.
+
+Validasi: AbstractAPI untuk verifikasi email atau nomor telepon.
+
+Penutup
+Terima kasih atas kesempatan yang diberikan. Saya menyadari bahwa ada ruang untuk perbaikan, dan saya berkomitmen untuk terus belajar serta mengembangkan diri.
