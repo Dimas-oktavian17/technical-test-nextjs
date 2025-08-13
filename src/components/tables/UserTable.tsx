@@ -78,7 +78,7 @@ export function UserTable({ children }: { children?: React.ReactNode }) {
         },
         {
             accessorKey: "image",
-            header: () => <div className="text-right">Avatar</div>,
+            header: () => <div className="text-left">Avatar</div>,
             cell: ({ row }) => (
                 <Avatar>
                     <AvatarImage src={row.getValue("image")} />
