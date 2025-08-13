@@ -68,6 +68,7 @@ export interface User {
         network: string;
     };
     role: string;
+    isNew?: boolean; // custom property add new users
 }
 
 export interface UsersResponse {
